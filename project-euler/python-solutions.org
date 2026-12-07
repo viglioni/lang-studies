@@ -1,0 +1,14 @@
+#+title: Euler Project
+
+
+** Exercise 1
+
+#+begin_src python :exports both :session
+  def mul_3_or_5(num):
+      return num % 5 == 0 or num % 3 == 0
+
+  mul_3_or_5(98237492380)
+#+end_src
+
+#+RESULTS:
+: True
